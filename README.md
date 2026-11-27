@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Merhaba, Ben Muhammet Ali Kocatürk!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0072FF&height=180§ion=header&text=Muhammet%20Ali%20Kocat%C3%BCrk&fontSize=38&fontColor=ffffff&fontAlignY=38" width="100%" />
 
 **C# · Python · C++ · Desktop & Software Development**
 
